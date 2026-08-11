@@ -36,13 +36,11 @@ position.sar = BestPosition1;
 position.eo = BestPosition2;
 
 %% 画结果图
-figure(3)
 % 绘图
 gca1=figure(1);
 gca2=figure(2);
-gca3=figure(3);
-PlotSolution(BestPosition1,model_sar,gca1,gca2,gca3);
-PlotSolution1(BestPosition2,model_eo,gca1,gca2,gca3);
+PlotSolution(BestPosition1,model_sar,gca1,gca2);
+PlotSolution1(BestPosition2,model_eo,gca1,gca2);
 %%
 % Display info
 

@@ -4,7 +4,7 @@
 - solutions with different views
 %}
 
-function PlotSolution1(sol,model,gca1,gca2,gca3)
+function PlotSolution1(sol,model,gca1,gca2)
 % global model
 % smooth = 0.99;
     %% Plot 3D view
